@@ -115,7 +115,7 @@
       "name": "Should I reserve a breakfast table in advance?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Reservations are recommended for weekends and holidays. The form opens an email draft: send your request and wait for our reply to confirm your table."
+        "text": "Reservations are recommended for weekends and holidays. Send your request and wait for our reply to confirm your table."
       }
     },
     {
@@ -136,7 +136,7 @@
   <link rel="stylesheet" href="sections.css">
   <link rel="stylesheet" href="gallery.css">
   <link rel="stylesheet" href="map-contrast.css">
-</head>
+<link rel="alternate" hreflang="en" href="https://adorabreakfast.com/"><link rel="alternate" hreflang="sl" href="https://adorabreakfast.com/sl/"><link rel="alternate" hreflang="de" href="https://adorabreakfast.com/de/"><link rel="alternate" hreflang="it" href="https://adorabreakfast.com/it/"><link rel="alternate" hreflang="x-default" href="https://adorabreakfast.com/"><link rel="stylesheet" href="/stay-assets/fonts.css"><script defer src="/stay-assets/direct.js"></script></head>
 <body>
   <main>
     <section class="hero">
@@ -153,7 +153,7 @@
     </section>
 
     <section id="reserve" class="reserve">
-      <div class="reserve-copy"><p class="kicker">Plan your breakfast</p><h2>Request a<br><em>breakfast table.</em></h2><p>Day visitors pay €35 per person. Villa Adora guests pay €24 unless breakfast is included. Choose your date and party size, then send the email. We’ll reply to confirm.</p><div class="contact"><span>◷ &nbsp;Daily · 7:30–10:30</span><a href="mailto:info@adorabreakfast.com?subject=Breakfast%20table%20at%20Villa%20Adora&amp;body=Hello%20Villa%20Adora%2C%0D%0ACould%20you%20confirm%20a%20breakfast%20table%20for%20us%3F%0D%0A%0D%0ADate%3A%20%0D%0ANumber%20of%20guests%3A%20%0D%0AName%3A%20">Email: info@adorabreakfast.com</a><a href="tel:+38651603858">Call: +386 51 603 858</a></div></div>
+      <div class="reserve-copy"><p class="kicker">Plan your breakfast</p><h2>Request a<br><em>breakfast table.</em></h2><p>Day visitors pay €35 per person. Villa Adora guests pay €24 unless breakfast is included. Choose your date and party size, then send your request. We’ll reply to confirm.</p><div class="contact"><span>◷ &nbsp;Daily · 7:30–10:30</span><a href="mailto:info@adorabreakfast.com?subject=Breakfast%20table%20at%20Villa%20Adora&amp;body=Hello%20Villa%20Adora%2C%0D%0ACould%20you%20confirm%20a%20breakfast%20table%20for%20us%3F%0D%0A%0D%0ADate%3A%20%0D%0ANumber%20of%20guests%3A%20%0D%0AName%3A%20">Email: info@adorabreakfast.com</a><a href="tel:+38651603858">Call: +386 51 603 858</a></div></div>
       <form id="breakfast-form" tabindex="-1" style="scroll-margin-top:24px" class="form"><label>Name<input name="name" autocomplete="name" required placeholder="Your name"></label><label>Date<input name="date" type="date" required></label><label>Guests<select name="guests"><option value="1">1 guest</option><option value="2">2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="7">7 guests</option><option value="8">8 guests</option><option value="group">9+ guests</option></select></label><label>Breakfast rate<select name="rate"><option value="35">Day visitor · €35</option><option value="24">Villa Adora guest · €24</option><option value="0">Included in my stay</option></select></label><label>Preferred seating<select name="seating"><option>Large terrace</option><option>Island view, in front of the pavilion</option><option>Inside the pavilion</option><option>Sundeck above the pavilion</option><option>Inside, depending on weather</option></select></label><label class="full-width">Notes<input name="notes" placeholder="Allergies or requests"></label><p class="party-total full-width" id="party-total" aria-live="polite">Breakfast total: €35 · 1 guest</p><button type="submit">Prepare email request <span>→</span></button><small>Review the draft, then open your email app and send it. We’ll reply to confirm your table.</small><noscript><style>.form > button[type="submit"]{display:none}</style><p class="full-width">Please <a href="mailto:info@adorabreakfast.com">email us</a> with your name, date and guest count, or call +386 51 603 858.</p></noscript><div class="request-fallback full-width" hidden><label>Request details<textarea readonly rows="7" id="request-details"></textarea></label><a class="button gold" target="_blank" rel="noopener" href="mailto:info@adorabreakfast.com">Open email app ↗</a> <button type="button" id="copy-request">Copy request</button><p>If your email app does not open, copy these details into an email to info@adorabreakfast.com, or call us.</p></div><p id="form-status" class="status" role="status"></p></form>
     </section>
 
@@ -208,7 +208,7 @@
         <details><summary>Where is Villa Adora breakfast?</summary><p>We are directly beside Lake Bled at Cesta svobode 35, with views of the lake and Bled Island. The centre of Bled is approximately a 10-minute walk away.</p></details>
         <details><summary>Can I choose where to sit?</summary><p>Yes. You can request the large terrace, a table with a view of the island in front of the pavilion, the pavilion, the sundeck above the pavilion, or an indoor table depending on your wishes and the weather.</p></details>
         <details><summary>Is parking available?</summary><p>Parking is available on request in front of the house. Sokol parking may also be available, subject to availability.</p></details>
-        <details><summary>Should I reserve a table?</summary><p>Reservations are recommended for weekends and holidays. The form opens an email draft: send your request and wait for our reply to confirm your table.</p></details>
+        <details><summary>Should I reserve a table?</summary><p>Reservations are recommended for weekends and holidays. Send your request and wait for our reply to confirm your table.</p></details>
         <details><summary>How much is breakfast, and what is included?</summary><p>Day visitors pay €35 per person. Villa Adora guests pay €24 unless breakfast is included in their stay. Choose from bakery items, warm breakfast dishes, fruit, yoghurt and cereals, with juice, coffee and tea. See the buffet selection above.</p></details>
       </div>
     </section>
@@ -233,7 +233,7 @@
   <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
     <span class="theme-toggle-icon" aria-hidden="true">☾</span>
   </button>
-  <footer><span>ADORA</span><a href="https://www.adorabled.com/" target="_blank" rel="noopener">Villa Adora hotel ↗</a><a href="tel:+38651603858">+386 51 603 858</a><a href="https://isakzvegelj.com/" target="_blank" rel="noopener" aria-label="Website by IZ">IZ</a></footer>
+  <footer><span>ADORA</span><a href="https://www.adorabled.com/" target="_blank" rel="noopener">Villa Adora hotel ↗</a><a href="tel:+38651603858">+386 51 603 858</a><a href="https://isakzvegelj.com/" target="_blank" rel="noopener" aria-label="Website by IZ">IZ</a></footer><nav class="bled-languages" aria-label="Languages" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;padding:14px;font:500 14px/1.5 sans-serif"><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="https://adorabreakfast.com/sl/" hreflang="sl" lang="sl">Slovenščina</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="https://adorabreakfast.com/de/" hreflang="de" lang="de">Deutsch</a><a style="color:inherit;text-decoration:underline;text-underline-offset:3px" href="https://adorabreakfast.com/it/" hreflang="it" lang="it">Italiano</a></nav>
   <script>
     const slovenian = {
       title: 'Zajtrk z razgledom na Bledu | Vila Adora',
@@ -254,7 +254,7 @@
       menuCopies: ['Sveži rogljički, kruh, maslo, marmelada in domače sladke dobrote.', 'Jajca, omlete, zelenjava, slanina in klobase.', 'Sezonsko sadje, jogurt, kosmiči, oreščki in semena.', 'Svež sok, smoothiji, kava in čaj.'],
       reserveKicker: 'Rezervirajte svojo mizo',
       reserveTitle: 'Povprašajte za<br><em>mizo za zajtrk.</em>',
-      reserveCopy: 'Zunanji obiskovalci plačajo 35 € na osebo. Gostje Vile Adora plačajo 24 € na osebo, če zajtrk ni vključen v ceno bivanja. Izberite datum in število gostov ter pošljite povpraševanje po e-pošti. Odgovorili bomo s potrditvijo razpoložljivosti. Lahko nas tudi pokličete.',
+      reserveCopy: 'Zunanji obiskovalci plačajo 35 € na osebo. Gostje Vile Adora plačajo 24 € na osebo, če zajtrk ni vključen v ceno bivanja. Izberite datum in število gostov ter pošljite povpraševanje. Odgovorili bomo s potrditvijo razpoložljivosti. Lahko nas tudi pokličete.',
       contact: ['◷ &nbsp;Vsak dan · 7:30–10:30'],
       labels: ['Ime', 'Datum', 'Gostje', 'Cena zajtrka', 'Želeno mesto', 'Opombe'],
       placeholders: ['Vaše ime', 'Alergije ali posebne želje'],
@@ -265,7 +265,7 @@
       faqKicker: 'Odgovori na vprašanja',
       faqTitle: 'Zajtrk na Bledu,<br><em>preprosto in brez skrbi.</em>',
       faqQuestions: ['Ali je zajtrk odprt tudi za zunanje obiskovalce?', 'Kdaj strežete zajtrk?', 'Kje je zajtrk Vile Adore?', 'Ali lahko izberem, kje bom sedel/a?', 'Ali je na voljo parkiranje?', 'Ali je priporočljiva rezervacija mize?', 'Koliko stane zajtrk in kaj vključuje?'],
-      faqAnswers: ['Da. Zajtrk v Vili Adora je odprt za hotelske goste in zunanje obiskovalce.', 'Zajtrk strežemo vsak dan od 7:30 do 10:30.', 'Smo neposredno ob Blejskem jezeru na naslovu Cesta svobode 35, s pogledom na jezero in Blejski otok. Center Bleda je oddaljen približno 10 minut hoje.', 'Da. Izberete lahko veliko teraso, mizo s pogledom na otok pred paviljonom, paviljon, sundeck nad paviljonom ali notranjo mizo, glede na vaše želje in vreme.', 'Parkiranje je na voljo na zahtevo pred hišo. Morda je na voljo tudi parkirišče Sokol, odvisno od razpoložljivosti.', 'Rezervacija je priporočljiva za vikende in praznike. Obrazec odpre osnutek e-pošte: pošljite povpraševanje in počakajte na naš odgovor za potrditev mize.', 'Zunanji obiskovalci plačajo 35 € na osebo. Gostje Vile Adora plačajo 24 € na osebo, če zajtrk ni vključen v ceno bivanja. Izbirate lahko med pekovskimi izdelki, toplimi jedmi, sadjem, jogurtom in kosmiči ter sokom, kavo in čajem. Ponudbo si oglejte zgoraj.'],
+      faqAnswers: ['Da. Zajtrk v Vili Adora je odprt za hotelske goste in zunanje obiskovalce.', 'Zajtrk strežemo vsak dan od 7:30 do 10:30.', 'Smo neposredno ob Blejskem jezeru na naslovu Cesta svobode 35, s pogledom na jezero in Blejski otok. Center Bleda je oddaljen približno 10 minut hoje.', 'Da. Izberete lahko veliko teraso, mizo s pogledom na otok pred paviljonom, paviljon, sundeck nad paviljonom ali notranjo mizo, glede na vaše želje in vreme.', 'Parkiranje je na voljo na zahtevo pred hišo. Morda je na voljo tudi parkirišče Sokol, odvisno od razpoložljivosti.', 'Rezervacija je priporočljiva za vikende in praznike. Pošljite povpraševanje in počakajte na naš odgovor za potrditev mize.', 'Zunanji obiskovalci plačajo 35 € na osebo. Gostje Vile Adora plačajo 24 € na osebo, če zajtrk ni vključen v ceno bivanja. Izbirate lahko med pekovskimi izdelki, toplimi jedmi, sadjem, jogurtom in kosmiči ter sokom, kavo in čajem. Ponudbo si oglejte zgoraj.'],
       locationKicker: 'Kako do nas',
       locationTitle: 'Neposredno ob<br><em>jezeru.</em>',
       locationCopy: 'Vila Adora stoji neposredno ob Blejskem jezeru, s pogledom na jezero in Blejski otok. Center Bleda je oddaljen približno 10 minut hoje. Parkiranje je na voljo na zahtevo pred hišo; morda je na voljo tudi parkirišče Sokol.',
